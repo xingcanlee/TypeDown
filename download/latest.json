@@ -1,0 +1,73 @@
+{
+  "id": "com.packr2.typedown",
+  "version": "0.2.9",
+  "notes": "- Optional local CLI image upload (Pail, PicGo, PicList): Added an optional Image Upload section in Preferences → General (off by default) that invokes locally installed pail, picgo, or piclist CLIs without a shell or in-app HTTP POST—passing only a single image path while credentials stay with the tool, showing upload progress with cancellation, and automatically falling back to local storage on failure or cancellation (#139).\n- Flicker-free outline tracking while typing: Resolved live heading offsets in O(log H) while the debounced document index is stale, stabilized outline list keys, and gated Rich and Source scroll probes on real scroll movement so the active outline heading never flickers or jumps while typing near section boundaries (#145).\n- Typora-style Ctrl/⌘+K inline links & SelectionBar separation: Decoupled Ctrl/⌘+K from the floating link card—pressing Ctrl/⌘+K now inserts or reveals inline [text](url) Markdown directly in both Rich and Source views (pre-filling clipboard URLs when present, with single-step undo), while the SelectionBar link button continues to open the floating LinkCard (#146).\n- Context-aware URL paste & template shortcode protection: Shielded URLs inside Hugo/template shortcodes ({{< ... >}} / {{% ... %}}) from GFM autolinking on parse and round-trip, and made URL/text pasting stay plain inside shortcodes, quoted attributes, inline code, raw HTML tags, and revealed Markdown delimiters (#147).\n- Source Mode bold heading caret alignment: Replaced CSS bold styling on Source Mode headings with measured EditorDecoration.fontWeight so caret placement and selection boundaries align accurately across CJK and Latin headings (#148).\n- Smooth large-folder collapse & middle-truncated filenames: Replaced Sidebar leaving-row ghosts with a flush GPU-composited clip drawer bounded to visible rows below the folder, prevented background subfolder prefetch from aborting active slides, audited all animateLayout sites for Reduced Motion and bulk-close stability, and applied native middle truncation (ellipsis-middle) to overflowing file and folder names across the Sidebar, Open Documents, Quick Open, Move chooser, and title bar (#153).\n- Streamlined update restart confirmation, smooth Preferences transitions & continuous progress bars: Moved unsaved-document confirmation upfront before downloading an Install and Restart update and added a dedicated restarting status state (#149); added GPU-composited open/close and section-switching transitions to Preferences (honoring Reduced Motion) and unified the About footer to Made with ❤️ by Dejavu Moe · Under MIT License (#150); upgraded update download and bottom-right busy toast progress bars to continuous spring-damped composited motion with asymptotic creep (#151).\n",
+  "localizedNotes": {
+    "zh": {
+      "url": "https://typedown.wz.io/download/notes.zh.md",
+      "sha256": "653d5fbff8e4300b480dd68309ae2df422352b1a82a4c3486f99662df064d1bf"
+    }
+  },
+  "platforms": {
+    "linux-x86_64": {
+      "url": "https://typedown.wz.io/download/TypeDown-0.2.9-linux-x86_64.tar.gz",
+      "sha256": "81d9c6e7915fddc9329f14117cfc1b8ad3f7a9cf1947975f2b51f1bac3966a88",
+      "size": 22153774,
+      "deltas": [
+        {
+          "from": "0.2.8",
+          "base": "d587da6975d6b6c4be523e2b19ac91573153c9487855572a7d3c8da9a7d76ad4",
+          "url": "https://typedown.wz.io/download/TypeDown-0.2.9-linux-x86_64.from-0.2.8.patch",
+          "sha256": "6386c4a76dc54b3e06e7a369c501fdcbee99ef6a93966e5cc17329978ff56a62",
+          "size": 223524,
+          "result": "37b1bf0b66451973cd49a45c15881205c1ee829fd72578064c445a994fcc56f1"
+        }
+      ]
+    },
+    "macos-aarch64": {
+      "url": "https://typedown.wz.io/download/TypeDown-0.2.9-macos-aarch64.tar.gz",
+      "sha256": "6232fe96c93c40c13bc64bdeed22299777689e205a7383e6ceb400f3ed13dadd",
+      "size": 11647244,
+      "deltas": [
+        {
+          "from": "0.2.8",
+          "base": "35c7069856513528ac34a61d1579f85ffb430dedb9eb067ba83a3f0c0f05ede6",
+          "url": "https://typedown.wz.io/download/TypeDown-0.2.9-macos-aarch64.from-0.2.8.patch",
+          "sha256": "c5d5d319ebd85d46df19e0b5d43dd904b56228e404421df772a4307e2c86d286",
+          "size": 3443256,
+          "result": "fcce3c38c6a14c361bbaf1a081855530cd52bd61c1e7ea332da7b51e2df64ced"
+        }
+      ]
+    },
+    "macos-x86_64": {
+      "url": "https://typedown.wz.io/download/TypeDown-0.2.9-macos-x86_64.tar.gz",
+      "sha256": "3ad851bf83aeafe528535bcc6f87be2d13108a5a104f85150db7db9e1e0b4272",
+      "size": 12658648,
+      "deltas": [
+        {
+          "from": "0.2.8",
+          "base": "6e956a9fad21371c1b9229474fcd1c3941b02670842baccd2db24336c79fff89",
+          "url": "https://typedown.wz.io/download/TypeDown-0.2.9-macos-x86_64.from-0.2.8.patch",
+          "sha256": "fe3faf32d43c26d197ed3a42f436f71cd26d470e76263f90dd64448d2c2b8fbf",
+          "size": 2423743,
+          "result": "a7c24ea65665de1371acb8c6d597fa2e973782f06b0bc6a775b097e2dff8af62"
+        }
+      ]
+    },
+    "windows-x86_64": {
+      "url": "https://typedown.wz.io/download/TypeDown-0.2.9-windows-x86_64.zip",
+      "sha256": "de3d1da4c62bf3a403bcfa581d3c8ad83f063e57380543faba0516c1d99a783c",
+      "size": 13416818,
+      "deltas": [
+        {
+          "from": "0.2.8",
+          "base": "0b811ba6a2d671bd4a1bab763e2715a7cf790bfb261c344c5cdd9722c42f7fdf",
+          "url": "https://typedown.wz.io/download/TypeDown-0.2.9-windows-x86_64.from-0.2.8.patch",
+          "sha256": "56b738e09628e403013511bbd4fb1a5b107fac5a572eba935e8b6598cc2ac937",
+          "size": 2863507,
+          "result": "11d7920bf1f93040abeb365b32bcb237fc6b3b484246482ffec86f35f6135213"
+        }
+      ]
+    }
+  }
+}
